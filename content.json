@@ -68,7 +68,9 @@
     "Charlott Greub | Advisor"
    ],
    "statusNote": "Research, site analysis and an early program are shown here. Design continues through spring 2027.",
-   "noNext": true
+   "noNext": true,
+   "videos": [],
+   "video": ""
   },
   {
    "id": "the-rook",
@@ -144,7 +146,13 @@
    "hidden": false,
    "status": "",
    "featured": true,
-   "hue": 176
+   "hue": 176,
+   "videos": [
+    {
+     "url": "https://youtu.be/84Wa6sAesG8",
+     "title": ""
+    }
+   ]
   },
   {
    "id": "sanford",
@@ -197,7 +205,9 @@
    "hidden": false,
    "status": "",
    "featured": false,
-   "hue": 28
+   "hue": 28,
+   "videos": [],
+   "video": ""
   },
   {
    "id": "ellipses-ink",
@@ -260,7 +270,9 @@
    "hidden": false,
    "status": "",
    "featured": false,
-   "hue": 205
+   "hue": 205,
+   "videos": [],
+   "video": ""
   },
   {
    "id": "teal-prairie",
@@ -302,7 +314,9 @@
     "Evren Akyuz",
     "Paige Bullington",
     "Camryn Bernard"
-   ]
+   ],
+   "videos": [],
+   "video": ""
   },
   {
    "id": "continuum",
@@ -345,7 +359,9 @@
    "hidden": false,
    "status": "",
    "featured": false,
-   "hue": 12
+   "hue": 12,
+   "videos": [],
+   "video": ""
   },
   {
    "id": "locavore",
@@ -380,7 +396,9 @@
     "Paola Flores",
     "Nick Becker",
     "Mathew Blaschko"
-   ]
+   ],
+   "videos": [],
+   "video": ""
   },
   {
    "id": "pella",
@@ -418,7 +436,9 @@
    "hidden": false,
    "status": "",
    "featured": false,
-   "hue": 215
+   "hue": 215,
+   "videos": [],
+   "video": ""
   },
   {
    "id": "rpcc",
@@ -448,7 +468,9 @@
    "hidden": false,
    "status": "",
    "featured": false,
-   "hue": 32
+   "hue": 32,
+   "videos": [],
+   "video": ""
   },
   {
    "id": "ndsu-museum",
@@ -479,7 +501,9 @@
    "hidden": false,
    "status": "",
    "featured": false,
-   "hue": 240
+   "hue": 240,
+   "videos": [],
+   "video": ""
   },
   {
    "id": "personal",
@@ -514,7 +538,9 @@
    "hidden": false,
    "status": "",
    "featured": false,
-   "hue": 140
+   "hue": 140,
+   "videos": [],
+   "video": ""
   }
  ],
  "research": [
@@ -634,7 +660,25 @@
      "Illustrarch. 2025. “Understanding Building Typology.” Illustrarch. https://illustrarch.com/articles/43196-understanding-building-typology.html#Recreational.",
      "Berlin-Memoire. 2025. “Karl-Marx-Allee — Europe’s Last Boulevard,” Berlin-Memoire. https://en.berlin-memoire.com/post/karl-marx-allee-europe-s-last-boulevard."
     ]
-   }
+   },
+   "facts": [
+    [
+     "Course",
+     "ARCH 474"
+    ],
+    [
+     "School",
+     "NDSU SoDAA"
+    ],
+    [
+     "Method",
+     "Eleven paper models"
+    ],
+    [
+     "Cities",
+     "Eleven across Europe"
+    ]
+   ]
   }
  ],
  "media": [
@@ -663,6 +707,17 @@
     "fit": "cover"
    },
    "hue": 190
+  },
+  {
+   "kind": "Article",
+   "title": "From an Address to a 3D Model: Building a Claude Skill for SketchUp",
+   "source": "BIM Chapters-",
+   "date": "December 2026",
+   "url": "https://bimchapters.blogspot.com/2026/12/from-address-to-3d-model-building.html",
+   "text": "Article on a Claude Skill I developed for an AI integration in architecture seminar. Hosted by Dan Stine AIA, AIA National AI Task Force + AIA National Tap Leadership.",
+   "image": {
+    "src": "up-mybw1j6c-1.jpg"
+   }
   },
   {
    "kind": "Article",
@@ -1008,7 +1063,11 @@
   "proTitle": "Professional",
   "techTitle": "Technical",
   "contactTitle": "Let's build something.",
-  "editLink": "Edit site"
+  "editLink": "Edit site",
+  "tipHover": "Hover over a building to see which project it is. Click to step inside.",
+  "tipTap": "Tap a building to see which project it is. Tap again to step inside.",
+  "nextLabel": "Next stop",
+  "nextButton": "Step inside"
  },
  "theater": {
   "on": true,
@@ -1044,5 +1103,14 @@
   "preset": "frost",
   "accent": "",
   "band": ""
+ },
+ "custom": [],
+ "signs": {},
+ "uploads": {
+  "up-mybw1j6c-1.jpg": [
+   991,
+   1171,
+   846
+  ]
  }
 }
