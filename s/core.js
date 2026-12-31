@@ -52,7 +52,7 @@ const picOf=src=>{if(!src)return null;const n=src.replace(/\.(jpe?g|png|webp)$/i
  const u=S.uploads[src];if(u)return{src:`i/${n}.jpg`,w:u[0],h:u[1],big:`i/${n}.jpg`,set:u[2]?`i/${n}-s.jpg ${u[2]}w, i/${n}.jpg ${u[0]}w`:''};
  return{src,w:1600,h:1000,big:src}};
 const ratio=src=>{const p=picOf(src);return p?p.w/p.h:1.6};
-const img=(src,alt,sizes='100vw',o={})=>{const p=picOf(src);if(!p)return '';return `<img src="${e(p.src)}"${p.set?` srcset="${p.set}" sizes="${sizes}"`:''} width="${p.w}" height="${p.h}" alt="${e(alt)}" ${o.now?'fetchpriority="high"':'loading="lazy"'} decoding="async" style="--r:${p.w}/${p.h}${o.pos?`;object-position:${e(o.pos)}`:''}">`};
+const img=(src,alt,sizes='100vw',o={})=>{const p=picOf(src);if(!p)return '';return `<img src="${e(p.src)}"${p.set?` srcset="${p.set}" sizes="${sizes}"`:''} width="${p.w}" height="${p.h}" alt="${e(alt)}" ${o.now?'fetchpriority="high"':'loading="lazy"'} decoding="async" style="--r:${p.w}/${p.h}${o.pos?`;object-position:${e(o.pos)};--o:${e(o.pos)}`:''}${o.zoom>1?`;--z:${+o.zoom}`:''}">`};
 const soon=t=>`<div class="soon"><b>Coming soon</b><span>${e(t)}</span></div>`;
 const cover=(p,sz)=>p.images[0]?.src?img(p.images[0].src,`${p.title}, ${p.images[0].caption}`,sz):soon(p.images[0]?.caption||'');
 const line=p=>[p.type,p.location,p.date].filter(Boolean).join(', ');
@@ -70,7 +70,10 @@ const ways=()=>`<div class="ways">${C.email?`<a class="btn" href="mailto:${e(C.e
 const act=m=>/video/i.test(m.kind)||ytId(m.url)?'Watch the video':/feature/i.test(m.kind)?'Read the feature':/podcast/i.test(m.kind)?'Listen':/award/i.test(m.kind)?'See the award':/post/i.test(m.kind)?'Read more':'Read the article';
 /* on the real site a YouTube link plays right here; the link itself still works if the player cannot load */
 const play=u=>REAL&&ytId(u)?` data-play="${ytId(u)}"`:'';
-const M=(m,sz,cls='')=>{const u=link(m.url),tag=u?'a':'div';return `<${tag} class="m ${cls} ${m.image?.src?'':'nopic'}"${u?` href="${e(u)}" target="_blank" rel="noopener"${play(u)}`:''}>${m.image?.src?`<div class="mp">${img(m.image.src,m.title,sz)}</div>`:''}<div class="mt"><span class="kind">${e([m.kind,m.source,m.date].filter(Boolean).join(', '))}</span><h3>${e(m.title)}</h3>${P(m.text)}${u?`<span class="kind go">${act(m)}</span>`:''}</div></${tag}>`};
+/* cards in the media row share one square crop: `pos` is the part to keep in view, `zoom` how far in */
+const cropPos=im=>/^\d+(\.\d+)?% \d+(\.\d+)?%$/.test(im?.pos||'')?im.pos:'50% 25%';
+const cropSize=im=>{const k=(Math.max(1,ratio(im.src)||1)*(+im.zoom||1)).toFixed(2);return `(max-width:700px) calc(30vw*${k}), calc(20vw*${k})`};
+const M=(m,sz,cls='')=>{const u=link(m.url),tag=u?'a':'div';return `<${tag} class="m ${cls} ${m.image?.src?'':'nopic'}"${u?` href="${e(u)}" target="_blank" rel="noopener"${play(u)}`:''}>${m.image?.src?`<div class="mp">${img(m.image.src,m.title,cls?sz:cropSize(m.image),{pos:cropPos(m.image),zoom:cls?1:+m.image.zoom})}</div>`:''}<div class="mt"><span class="kind">${e([m.kind,m.source,m.date].filter(Boolean).join(', '))}</span><h3>${e(m.title)}</h3>${P(m.text)}${u?`<span class="kind go">${act(m)}</span>`:''}</div></${tag}>`};
 const roles=()=>L.roles.filter(r=>r[0]||r[1]).length?`<h3 class="also">${e(T.alsoLabel)}</h3><ul class="roles">${L.roles.filter(r=>r[0]||r[1]).map(r=>`<li>${/^member$/i.test(r[0])?e(r[1]):e([r[0],r[1]].filter(Boolean).join(', '))}</li>`).join('')}</ul>`:'';
 const skills=()=>`<div class="skills">${[[T.proTitle,A.pro],[T.techTitle,A.tech]].filter(x=>x[1]?.length).map(([t,l])=>`<div><h3>${e(t)}</h3><p>${l.map(e).join(', ')}</p></div>`).join('')}</div>`;
 const credits=p=>(p.credits||[]).length?`<div class="credits"><h3>Team and credits</h3><p>${p.credits.map(c=>{const[n,r]=c.split('|').map(t=>t.trim());return e(n)+(r?` (${e(r)})`:'')}).join(', ')}</p></div>`:'';
@@ -145,7 +148,7 @@ document.addEventListener('click',ev=>{const b=ev.target.closest('button,a');if(
 addEventListener('keydown',ev=>{if(ev.key==='Escape'&&$('#nav')?.classList.contains('open')){setMenu(false);$('.mb').focus()}});
 /* ---------- the edit page loads only when someone opens it ---------- */
 let editorReady=null;
-function openEditor(){editorReady??=new Promise((ok,no)=>{const c=document.createElement('link');c.rel='stylesheet';c.href='s/edit.css';document.head.append(c);const add=f=>new Promise((y,n)=>{const s=document.createElement('script');s.src=f;s.onload=y;s.onerror=n;document.head.append(s)});add('s/pages.js').then(()=>add('s/edit.js')).then(ok).catch(()=>{editorReady=null;no()})});editorReady.then(()=>showEditor()).catch(()=>{$('#app').innerHTML='<div class="plain pad"><h1>The edit page could not load</h1><p>Check your connection and refresh.</p></div>'})}
+function openEditor(){editorReady??=new Promise((ok,no)=>{const c=document.createElement('link');c.rel='stylesheet';c.href='s/edit.css?v=3';document.head.append(c);const add=f=>new Promise((y,n)=>{const s=document.createElement('script');s.src=f;s.onload=y;s.onerror=n;document.head.append(s)});add('s/pages.js?v=3').then(()=>add('s/edit.js?v=3')).then(ok).catch(()=>{editorReady=null;no()})});editorReady.then(()=>showEditor()).catch(()=>{$('#app').innerHTML='<div class="plain pad"><h1>The edit page could not load</h1><p>Check your connection and refresh.</p></div>'})}
 const drawHead=()=>{const t=$('.top');t.innerHTML=header()};
 async function start(o={}){try{await begin(o)}catch(x){console.error(x);document.documentElement.classList.remove('js')}}
 async function begin(o){const sim=window.name==='phone-sim'||window.name==='site-sim';let d=null;
