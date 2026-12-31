@@ -141,3 +141,4 @@ dialog.player{border:0;padding:0;margin:auto;width:min(94vw,calc(86dvh*1.7778));
 .next:hover .btn{background:#222!important;color:#fff!important}.now svg{background:var(--act,#222);fill:var(--hovink,#fff)}
 .top nav a:hover,.top nav a[aria-current]{text-decoration-color:var(--act)}.go,.exit{text-decoration-color:var(--act);text-decoration-thickness:2px}
 .exit{margin:0}.plain .exit{display:flex;width:max-content;max-width:100%}
+.win.zoom .tin{will-change:transform}.tin canvas.veil{position:absolute;left:-20%;top:-20%;width:140%;height:140%;will-change:opacity}

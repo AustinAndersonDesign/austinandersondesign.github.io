@@ -136,8 +136,9 @@ document.addEventListener('click',ev=>{const b=ev.target.closest('button,a');if(
  if(b.dataset.shut!==undefined){const d=b.closest('details');d.open=false;d.scrollIntoView({block:'center',behavior:'instant'});$('summary',d).focus({preventScroll:true});return}
  if(b.dataset.open){enlarge(b);return}
  if(b.dataset.phone!==undefined){phone(b.dataset.phone+location.hash);return}
- const h=b.getAttribute('href');if(h&&isRoot(here)&&!b.target){const c=b.closest('.hero')?'town':b.closest('section[id]')?.id;if(c&&c!=='contact')origin={v:here.v,id:here.id,sec:c,y:scrollY,off:b.getBoundingClientRect().top,href:h,moved:false}}
- if(!h||b.target||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.button)return;
+ const h=b.getAttribute('href');/* the map's areas are SVG links, whose .target is an object, so ask for the attribute */
+ const away=b.getAttribute('target');if(h&&isRoot(here)&&!away){const c=b.closest('.hero')?'town':b.closest('section[id]')?.id;if(c&&c!=='contact')origin={v:here.v,id:here.id,sec:c,y:scrollY,off:b.getBoundingClientRect().top,href:h,moved:false}}
+ if(!h||away||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.button)return;
  fresh=!!b.closest('#nav');
  if(REAL&&/^\/(#|$|[^/])/.test(h)){ev.preventDefault();const same=location.pathname+location.hash===h||(h==='/'&&location.pathname==='/'&&!location.hash);if(!same)history.pushState(null,'',h);route();return}
  if(h[0]==='#'&&h===location.hash){ev.preventDefault();here&&route()}});
