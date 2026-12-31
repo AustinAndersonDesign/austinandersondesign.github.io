@@ -1100,9 +1100,10 @@
   }
  ],
  "look": {
-  "preset": "frost",
+  "preset": "town",
   "accent": "",
-  "band": ""
+  "band": "",
+  "soft": ""
  },
  "custom": [],
  "signs": {},
