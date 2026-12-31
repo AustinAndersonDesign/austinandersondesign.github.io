@@ -1,10 +1,10 @@
-# Austin Anderson portfolio
+# austinandersondesign.github.io
 
-Live site: https://austinandersondesign.github.io/
+Austin Anderson's architecture portfolio. Plain files, no build step.
 
-- `index.html` is the whole site and the private editor. Open the editor at https://austinandersondesign.github.io/#edit
-- `content.json` holds every word, setting and photo choice. The editor saves to it; you never need to edit it by hand.
-- `photos/` holds the images. New photos uploaded in the editor are saved here automatically.
-- Every save is a commit, so the History list in the editor (and this repository's commit history) can bring back any earlier version.
+- `content.json`: every word, setting and layout choice. The private edit page (`/#edit`) changes this file.
+- `index.html`: the home page shell. Project folders such as `the-rook/` give each project its own address; the edit page rewrites them on publish.
+- `s/`: styles and scripts. `i/`: pictures. `f/`: fonts, with their license.
+- The version before the December 2026 redesign is saved on the branch `before-redesign`.
 
-Do not rename this repository, the GitHub username, or `index.html`: printed QR codes point to the address above.
+Do not rename this repository, the GitHub username, or `index.html`: printed QR codes and social links point to https://austinandersondesign.github.io/

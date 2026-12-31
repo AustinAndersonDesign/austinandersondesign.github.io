@@ -19,31 +19,46 @@
    "date": "2026 to 2027",
    "location": "Detroit, MI",
    "team": "Advisor: Professor Charlott Greub",
-   "text": "How can architecture, backed by a community ownership model, turn underused urban land into affordable mixed-use neighborhoods that reinvest in themselves without displacing the people already there?\n\nThe thesis pairs a community land trust with infill and adaptive reuse across a Detroit block, keeping housing, productive space and local enterprise affordable while preserving the identity of the neighborhood. Drawings and design development are on the way.",
+   "text": "How can architecture, supported by a community ownership model, turn underinvested urban areas into affordable, mixed-use neighborhoods that reinvest in themselves without displacing the community already there?\n\nThe thesis pairs a community land trust, where a nonprofit holds the land and residents own their homes, with infill and adaptive reuse across a small group of blocks near Belle Isle in Detroit. The goal is housing and local business space that stay affordable while keeping the neighborhood's identity.\n\nNext comes the design of the blocks and two building prototypes: a market hall and a rowhome with an accessory dwelling unit.",
    "images": [
     {
+     "caption": "Site model, East Grand Boulevard",
+     "src": "thesis-site-model.jpg",
+     "feature": false
+    },
+    {
      "caption": "Detroit site",
-     "src": null,
+     "src": "thesis-detroit-site.jpg",
      "feature": false,
-     "soon": true
+     "fit": "contain"
     },
     {
      "caption": "Community land trust model",
-     "src": null,
+     "src": "thesis-land-trust.jpg",
      "feature": false,
-     "soon": true
+     "fit": "contain"
     },
     {
-     "caption": "Block strategy",
-     "src": null,
+     "caption": "Block strategy, initial research proposal",
+     "src": "thesis-block-strategy.jpg",
      "feature": false,
-     "soon": true
+     "fit": "contain"
+    },
+    {
+     "caption": "Existing buildings studied for reuse, 116 and 130 East Grand Boulevard",
+     "src": "thesis-reuse-hub.jpg",
+     "feature": false
+    },
+    {
+     "caption": "Existing apartments studied for reuse, 208 East Grand Boulevard",
+     "src": "thesis-reuse-208.jpg",
+     "feature": false
     },
     {
      "caption": "Adaptive reuse and infill study",
-     "src": null,
+     "src": "thesis-building-types.jpg",
      "feature": false,
-     "soon": true
+     "fit": "contain"
     }
    ],
    "hidden": false,
@@ -51,7 +66,9 @@
    "hue": 160,
    "credits": [
     "Charlott Greub | Advisor"
-   ]
+   ],
+   "statusNote": "Research, site analysis and an early program are shown here. Design continues through spring 2027.",
+   "noNext": true
   },
   {
    "id": "the-rook",
@@ -61,7 +78,7 @@
    "location": "Bismarck, ND",
    "team": "",
    "video": "https://youtu.be/84Wa6sAesG8",
-   "text": "A mixed-use senior housing community in downtown Bismarck, designed so residents can age in place and grounded in the Bismarck 2045 Comprehensive Plan.\n\nA U-shaped plan wraps a central Green Corridor. A concrete podium carries mass timber above, and the building targets LEED Platinum through passive solar design, stack-effect ventilation and photovoltaic generation.",
+   "text": "A mixed-use senior housing community in downtown Bismarck, designed so residents can age in place and grounded in the Bismarck 2045 Comprehensive Plan.\n\nA U-shaped plan wraps a central Green Corridor. A concrete podium carries mass timber above, and the design achieved LEED Platinum on the LEED checklist, scoring 108 points, through passive solar design, stack-effect ventilation and photovoltaic generation.",
    "images": [
     {
      "src": "rook-sw.jpg",
@@ -302,6 +319,11 @@
      "feature": true
     },
     {
+     "caption": "Interior",
+     "src": "continuum-interior.jpg",
+     "feature": false
+    },
+    {
      "src": "continuum-floor-plans.jpg",
      "caption": "Floor plans",
      "feature": false,
@@ -411,6 +433,16 @@
      "src": "new-mexico-front.jpg",
      "caption": "Front exterior",
      "feature": false
+    },
+    {
+     "caption": "Exterior detail",
+     "src": "new-mexico-exterior-detail.jpg",
+     "feature": false
+    },
+    {
+     "caption": "Interior detail",
+     "src": "new-mexico-interior-detail.jpg",
+     "feature": false
     }
    ],
    "hidden": false,
@@ -464,6 +496,11 @@
      "feature": false
     },
     {
+     "caption": "Map of the whole city",
+     "src": "personal-project-map.jpg",
+     "feature": false
+    },
+    {
      "src": "personal-project-view-n.jpg",
      "caption": "View north",
      "feature": false
@@ -487,14 +524,14 @@
    "status": "In progress",
    "course": "M.Arch Thesis, advised by Professor Charlott Greub",
    "project": "thesis",
-   "summary": "Transforming underinvested urban areas into affordable mixed-use housing, supported by a community ownership model, in Detroit, Michigan.",
+   "summary": "Turning underinvested urban areas into affordable, mixed-use neighborhoods in Detroit, Michigan, supported by community ownership.",
    "questions": [
-    "Community ownership: how a community land trust can keep a neighborhood affordable and let it reinvest in itself.",
-    "Urban design: how infill and adaptive reuse across a Detroit block can add housing, productive space and local enterprise while keeping the neighborhood's identity.",
-    "Together: how the ownership model and the design strategy can work as one, so growth happens without displacing the existing community."
+    "Community ownership: how a community land trust can own and govern a neighborhood so it stays affordable.",
+    "Urban design: how infill and adaptive reuse across a small group of blocks in Detroit can add housing and space for local business while keeping the neighborhood's character.",
+    "Together: how planning ownership and design as one from the start lets a neighborhood grow without displacing the people who live there."
    ],
    "image": {
-    "soon": true
+    "src": "thesis-detroit-site.jpg"
    },
    "hue": 160
   },
@@ -582,10 +619,37 @@
      "caption": "The eleven typologies",
      "feature": false
     }
-   ]
+   ],
+   "essay": {
+    "title": "Read the full research essay",
+    "byline": "ARCH 474, Professors Taplin and Strand, December 19, 2025",
+    "text": "The idea of creating an “ideal” city has driven urban design and architectural thinking from the Renaissance geometries of Europe to the modern urban master plans of the Americas. Yet, as SPACE10’s reflection of The Ideal City suggests, the pursuit of a utopian city is less about perfection and more about creating possibility. It is important to call attention early on in my research to the point that one's “ideal City” may not be another’s- there is no singular “ideal city”, rather, there are ways to elevate connections, and syntheses within urban neighborhoods.\n\nThis project begins with that understanding. It studies how distinct regional typologies from different cultural and historical contexts can coexist within an urban framework. It examines how various building forms can represent values such as community, governance, culture, and connection. This research aims to explore how the synthesis of distinct regional building typologies within a single urban neighborhood can reveal strategies for fostering cultural cohesion and a symbiotic relationship within the built environment.\n\nAccompanying this essay is a physical model composed of 11 distinct typologies from across Europe (detailed below), each model was folded and designed from paper while I was physically present in the city it is representing. The choice of a paper medium was also intentional to represent the forgiving, familiar, and humanness in design which felt important to me when considering such human concepts as life and community. Working on the models in place made the process less about formal documentation, and more about observation. I considered scale, materiality, movement, and considered how people actually occupied the spaces I was in.\n\nThe physical act of folding paper and drawing or painting each piece became a way of thinking, where understanding emerged through creating. The ease of folding a rectangle, as with Berlin, was considerably easier to do than with the intricacy of the multiple forms with the other pieces- a direct relation and understanding to the point of Berlin's typology, efficiency!\n\nA lot of my reasoning behind this research and project developed as I worked through it. I had ideas of established urban theories and texts, but deciding which ones I wanted to inform my research came much after the creation of my models arose. In a way, I believe this looser foundation actually allowed me to focus more on the sensory and gut experiences while visiting these places than by crowding my judgment with educational texts. Because of this late development, many of the most influential insights came from walking, listening and informal conversations with locals about their homes and neighborhoods. Certain assumptions were challenged through this process, and similarities between cities became clear. These realizations did not happen overnight, but as gradual shifts in my perception of European cities, shaped by certain design repetitions, historical contexts, and physical experiences with a place. The largest of these similarities that come to mind is the impact of WWII, and surprisingly, a larger focus on sustainability was apparent rather than in the US.\n\nThis project ultimately resists presenting a single “ideal” urban or neighborhood layout. Instead, the model functions as an interactive system that invites viewers to rearrange the typologies and construct their own interpretations of their ideal urban layout. With hopes of documenting the various iterations by the audience, it is acknowledged that cities are shaped as much by individual values and lived experiences as by planning principles. So, by giving nothing more than a framework of understanding, and a basic environment to design in, Between the Folds reframes the ideal city not as a fixed outcome, but as an ongoing collective process.\n\n## Understanding Regional Differences\n\nThis study draws from eleven regional typologies from across Europe, each representing a unique function that is deemed necessary for a well functioning city:\n\n- Berlin – Prefabricated Communist Apartment Blocks (Residency)\n\n- Copenhagen – Scandinavian Modern Museum (Culture)\n\n- Prague – Medieval/Baroque Hotel (Hospitality)\n\n- London – Renaissance/Medieval Church (Spirituality)\n\n- Freiburg – Mill (Work / Connection to Nature)\n\n- Amsterdam – Train Station (Connection)\n\n- Paris – Café/Theatre (Entertainment)\n\n- Bayeux – Town Hall (Government)\n\n- Florence – Venetian School (Education)\n\n- Rome – Restaurant (Food)\n\n- Interlaken – Hospital (Healthcare)\n\nThese typologies, spanning an entire continent, represent a crossroads of urban functions that collectively form the ecosystem of a thriving city. If each typology is not understood in terms of its placement, however, the neighborhood may fall into disarray rather than symbiosis. The study seeks to understand how these individual systems interact, and influence the experience of those residing within these neighborhoods.\n\nResearch into Jan Gehl's Life Between Buildings/Cities for People, and Jane Jacobs’ The Death and Life of Great American Cities, helped identify the 11 typologies and thematic areas considered necessary for a successful, functioning, and engaging city. Since this study focuses on a smaller scale of a neighborhood rather than an entire city, Carlos Moreno’s concept of the 15-Minute City was also referenced to determine what should exist within a neighborhood for its residents vs. what should be accessible by means of transit. As for what typology falls under each region, inspiration was drawn from the tours, museums, and interactions had with local residents of each city when visiting. For example, Freiburg, Germany, has a large system of “Bachles” or small canals running through the city. According to law, any residents of buildings on this system have a right to the water and movement created by the water so you’ll see kids playing in it, people washing in it, and even used as a source of power. This integration of natural systems into daily life was especially apparent at the university and provides insight into the city’s relationship between built and natural environments.\n\nJan Gehl’s research emphasizes that cities should most importantly be designed around human experiences rather than vehicular travel or abstract form. In Life Between Buildings, and Cities for People, Gehl argues that the success of an urban environment is measured not by its artistic characteristics or beauty alone, but foremost by how comfortably people can walk, gather, and interact within the community itself. “Life between buildings (referring to the experience of one living in a place, not the title) is both more relevant and more interesting to look at in the long run than are any combination of colored concrete and staggered building forms” (Gehl, 1971).\n\nElements such as scale, rhythm, visibility and proximity to others play a crucial role in encouraging a social community. The idea references the newer concept of third spaces, creating public places to stop and hangout, rather than just to pass through. These ideas informed this research by framing buildings not as isolated objects, but as smaller pieces of a larger network that shape how people encounter each other every day.\n\nJane Jacobs’ The Death and Life of Great American Cities critiques top-down planning approaches that overlook the complexity of urban systems. Jacobs often condemns large scale urban redesigns in favor of short blocks or small scale projects focused on each neighborhood's unique characteristics and residents. She also advocates for mixed-use neighborhoods and density that supports continuous activity throughout the day, emphasizing what she calls “eyes on the streets”, or informal surveillance. “... there must be eyes upon the street, eyes belonging to those we might call the natural proprietors of the street. The buildings on a street equipped to handle strangers and to ensure the safety of both residents and strangers, buildings must be oriented to the street” (Jacobs, 1961). This Jacobs quote outlines both the importance of a concept for security but also a planning idea of building orientation. This is especially useful when considering the building typologies used that may lend well to strangers, or visitors, theoretically visiting this place in the hotel, train station, or museum typologies. This all draws from Jacobs’ understanding of cities as self-organizing systems by its residents. Social trust and repeated casual interactions are more important than monumental planning gestures or governance.\n\nAlthough I believe the above concepts to be timeless, Carlos Moreno offers a more recent concept, the 15-Minute City. This model proposes that essential daily functions such as healthcare, work, education, culture, recreation, etc, should be reachable within a short walk or bike-ride. This concept may be the most influential when considering the typologies I picked and scale of the model created. I also think this study stands astute as it is the only concept studied that offers no formal urban layout or practice, just a concept that can be implemented anywhere in the world. In summary, Moreno says, “Neighborhoods should be designed so that we can live, work, and thrive in them without having to constantly commute elsewhere” (Moreno, 2020). In the context of this project, the 15-minute city serves not as a strict mold to fit into, but as a lens through which the relationship between typologies can be examined and taken into account when synthesizing.\n\nNumerous urban planning frameworks define a “successful” or otherwise complete city. Some of these frameworks are mentioned here, this research does not aim to strictly follow one or two approaches. Rather, it explores a synthesis of these frameworks, reflecting the project's goal to synthesize the typologies themselves. Most urban studies converge on the goal of fostering symbiosis of people, buildings, and the environment, recognizing that a city functions as an interdependent organism rather than a mechanical or 2-D plan. Key considerations observed during city exploration included human scale, design style, materiality, density, and wayfinding (whether intentional or accidental). These theories provide a framework for understanding how urban life functions at the neighborhood scale. The following typologies demonstrate how these ideas appear in built form across Europe.\n\nPost World-War II, Berlin saw the rise of prefabricated concrete apartment blocks in an effort to re-house as many people as quickly as possible. Although massive housing efforts arose on both sides of the Berlin Wall, these prefabricated blocks became emblematic of the socialist efficiency and equality of the East and the Soviet Union. These blocks were instrumental in post-war reconstruction but often lacked ornamentation while prioritizing functionalism and social/political plays. While in Berlin, this style of residence was quite apparent, especially in the Karl-Marx-Allee. The repetitive form of these monotonous structures offer a unique glimpse into the city's history.\n\nFrom personal visits to these sites, I grew only slightly in admiration. I believe the lack of character and wayfinding created a dystopian feeling about the blocks. With no way to decipher between buildings except the advertisements on top of them, I believe the structures themselves were too mundane to enjoy. However, on a planning aspect these housing initiatives were often celebrated for their connections to green space. Courtyards in the middle of blocks, or orientation to a green space makes these a great study as well as their historical significance to the city.\n\nThe modern Scandinavian architecture of Copenhagen stood out as light and human centered. Museums and public libraries here illustrate how cultural spaces should merge natural art with human-created works. The open design philosophy here promoted views to the rivers and sky as well as abundance of light and lighting paths to have light reach the far interiors of public buildings. Materials such as stone, steel, and glass are used honestly, avoiding artificial colors or forced uniformity.\n\nIn this interpretation, the museum typology can represent the cultural anchor for our neighborhood. It can be a public space to invite and inspire the community through connections not only to the human scale, but also to the natural surroundings.\n\nPrague’s UNESCO protected Baroque and medieval core is a fantastic example of layered connectivity. Narrow cobbled streets turn to public alleyways and courtyards that create an exciting maze to explore. In the context of this historic core, hotels are not only serving as a place to sleep, but they also act as a melting pot between locals and travelers by melding public and private spheres. This typology embodies urban hospitality as its architecture invites people to visit and facilitate exchange.\n\nPrague's hotel scene was particularly unique in this sense as its high density in its core requires a mixed use of buildings. It was common to see taverns, cafes, or shops on the street level of these typologies as a rear entrance would act as the front door to hotels and hostels. The idea that structures can be accessed from multiple sides depending on its use can be used beneficially when considering a neighborhood layout.\n\nIn London, historic churches serve as civic anchors in its community. They provide both aptitude and social infrastructure. The church typology can represent collective gathering and continuity in a place where tradition and community intersect!\n\nChurches in London also served often as the physical anchor for a neighborhood, they would sit in the middle of the action or at the end of a dictated boulevard. These magnificent structures also often stood out as the main wayfinding point when trying to navigate as the height of the steeple was often noticeable. I believe the inevitable noticing of these churches and their physical provenance is the leading reason they often seemed to land as the neighborhood's collective gathering space.\n\nI believe in the context of considering an idealistic neighborhood and the limited size of a physical model that this “church” only holds that name due to the relevance of that typology to the city of London. When considering a diversity of building typologies, I believe in considering a diversity of inhabitants and therefore believe this structure should stand for religion/spirituality as a whole, not just a church as in a Christian sense.\n\nRooted in ecological consciousness, Freiburg embodies the connection between urban and nature as it works to be a sustainable metropolis. The “Mill” typology reflects productive architecture as a structure that can integrate natural systems into daily function. The mill resembles not only Freiburg as a connection to nature but also as a literal link to the city's history. The mill in this context also doubles as a traditional way of work, relying on nature and water as a way of life.\n\nAmsterdam is a fantastic example of a transit city. Amsterdam's old core was master planned to consider transit at the heart of its design. In the center of its canal layout is Amsterdam Grand Central Station with vehicular and tram through ways stemming out from it. Originally, as well, the canals in Amsterdam were to transfer and store goods from its main port. The station typology embodies connectivity, arrival, and departure to and from a city. This, again, helps to relay the importance of considering what lies outside of the neighborhood, not just what lies inside of the area itself.\n\nIn the idea of a 15-minute city, it is understood that not everything a person needs to thrive can or should be within one's neighborhood. Whether traveling, going to a speciality service, or venturing to a new experience, a reliable connection to other parts of the world is required to thrive. That is where the station typology comes in- seeing residents out, but also inviting visitors into the neighborhood.\n\nOften considered a cultural hub as a whole, Paris is known for boasting the arts through theatre and street performances- creating a beating heart for urban life. Theatres, cabarets, and operas create a space where conversation, performance, and politics can blend. The creativity and inherent human connection created in theatres represents informal social exchange and an intersection of art to everyday life.\n\nThe town or city hall symbolizes governance and civic order. In smaller European towns, such as Bayeux, France, it can also reflect local identity and the notion that each resident gets a say in the governance of their place.\n\nAnother important aspect to the symbol of governance is access to it by the people it rules. That’s another reason I believe this fell well unto Bayeux as its local government has passed a ruling to protect its medieval character and small town charm avoiding chain brands and massive apartments. Bayeux maintains a very similar building style throughout with stone buildings and a capped height at four levels tall (exception for the Notre-Dame de Bayeux), this rare historic unity is largely thanks to it being spared during the D-Day push of World War II.\n\nFlorence, Italy, has historically merged education with art and community. The school representing Florence signifies knowledge exchange and inter-generational learning which can be seen as the foundation for civic development. Access to education allows a bright future and continual investment from a neighborhood's people back into said neighborhood itself. Examples of this can be seen especially in its leather schools which directly link to the success of the city’s growth and industry if not the main proprietor of its craftsmanship identity.\n\nAgain, Jane Jacobs often emphasized having “Eyes on the streets” and alluded that having schools accessible in a neighborhood not only draws people to live in an area, but also draws those people to be actively involved in the area and create safe, lively streets.\n\nOutside of the obvious realization that humans need food, Rome has often sat head of the table in terms of showcasing culinary delight. These restaurants, trattorias, and piazzas showcase the architecture of excess as well. When a city, or in this case, an empire exists in a successful state for long enough, culinary delights can form as they are no longer just food to survive, but rather an artform in itself. As Rome was not built in a day, neither was its culinary excellence, or its claim to international recognition for its cultural foods.\n\nInterlaken doesn’t represent the healthcare typology because it necessarily has fantastic hospitals, rather it represents the healing and peace fostered by the relaxed culture in this small Swiss town. Surrounded by mountains and calm landscapes, this reflects a holistic approach to healing, combining medical function with the restorative power of nature. The hospital typology belonging to Interlaken can represent care, resilience and wellbeing, rather than medical genius.\n\nInterlaken’s placement between two mountain ranges and two large alpine lakes creates an environment where locals are encouraged to hike, swim, bike, and walk rather than drive about their daily routine.\n\nThrough the study of these eleven typologies, this project proves that cities are not understood through singular plans, but through human experiences like walking, gathering, learning and moving. My understanding of these ideas did not come about linearly or from one theory alone. Instead, these ideas presented themselves through physically making, revising, and by being physically present within each city and neighborhood. Folding paper, observing how people occupied space, and noticing patterns across vastly different cultural contexts reshaped how I think about urban form. That is why, instead of producing a solution or urban plan, this research reinforces the idea that cities are inherently iterative, shaped by the lived experience- much like my experience within this research and project.\n\nBy resisting any version of an “ideal” neighborhood, Between the Folds instead offers a framework for exploration. The physical model invites viewers to participate, rearrange, and place typologies how they see fit based on their own values, acknowledging that what makes a city liveable varies from person to person. In doing so, the project reframes the ideal city not as a one-size-fits-all solution, but as an ongoing conversation. It also takes a step to inform the viewer, through a tactile experience, about what possibilities could lay ahead for their own communities. I hope this experience can inspire the viewers to take a look into their own neighborhoods and wonder what they would want within it?",
+    "refs": [
+     "Gehl, Jan. 1971. Life Between Buildings: Using Public Space. Copenhagen: Island Press.",
+     "Gehl, Jan. 2013. Cities for People. Washington, DC: Island Press.",
+     "Jacobs, Jane. 1961. The Death and Life of Great American Cities. New York: Random House.",
+     "Moreno, Carlos. 2020. “The 15-Minute City” (TED Talk), TED, October 10, 2020.",
+     "SPACE10 and gestalten. 2021. The Ideal City: Exploring Urban Futures. Edited by gestalten & SPACE10. Copenhagen: SPACE10 and Gestalten",
+     "World City Trail. 2025. “The Bachle in Freiburg,” WorldCityTrail, July 27, 2025. https://worldcitytrail.com/2025/07/27/the-bachle-in-freiburg/.",
+     "Illustrarch. 2025. “Understanding Building Typology.” Illustrarch. https://illustrarch.com/articles/43196-understanding-building-typology.html#Recreational.",
+     "Berlin-Memoire. 2025. “Karl-Marx-Allee — Europe’s Last Boulevard,” Berlin-Memoire. https://en.berlin-memoire.com/post/karl-marx-allee-europe-s-last-boulevard."
+    ]
+   }
   }
  ],
  "media": [
+  {
+   "kind": "Article",
+   "title": "Blue Key awards honorary membership to Landon's Light",
+   "source": "NDSU News",
+   "date": "October 2026",
+   "url": "https://www.ndsu.edu/news/2026-10-27-blue-key-awards-honorary-membership-landons-light",
+   "text": "At the 2026 Homecoming Show, Blue Key Honor Society, which I lead as president, gave Landon Solberg a posthumous honorary membership. Landon's Light supports children facing serious illness.",
+   "image": {
+    "src": "landons-light-linkedin.jpg"
+   },
+   "hue": 200
+  },
   {
    "kind": "Video",
    "title": "Real Talk: leadership and integrity",
@@ -599,18 +663,6 @@
     "fit": "cover"
    },
    "hue": 190
-  },
-  {
-   "kind": "Article",
-   "title": "Blue Key awards honorary membership to Landon's Light",
-   "source": "NDSU News",
-   "date": "October 2026",
-   "url": "https://www.ndsu.edu/news/2026-10-27-blue-key-awards-honorary-membership-landons-light",
-   "text": "At the 2026 Homecoming Show, Blue Key Honor Society, which I lead as president, gave Landon Solberg a posthumous honorary membership. Landon's Light supports children facing serious illness.",
-   "image": {
-    "src": "landons-light-linkedin.jpg"
-   },
-   "hue": 200
   },
   {
    "kind": "Article",
@@ -768,7 +820,8 @@
    "Adobe Creative Suite",
    "Microsoft Office",
    "GIS",
-   "Hand modeling and drawing"
+   "Hand modeling and drawing",
+   "AI literacy"
   ],
   "photo": {
    "src": "headshot.jpg"
@@ -951,7 +1004,7 @@
   "researchSub": "Thesis work and research at NDSU.",
   "typTitle": "The eleven typologies",
   "aboutTitle": "About",
-  "aboutSub": "Architecture student, emerging professional, and someone who likes running the meeting.",
+  "aboutSub": "Architecture student and emerging professional.",
   "proTitle": "Professional",
   "techTitle": "Technical",
   "contactTitle": "Let's build something.",
@@ -971,6 +1024,10 @@
    "show": true
   },
   {
+   "id": "media",
+   "show": true
+  },
+  {
    "id": "work",
    "show": true
   },
@@ -984,7 +1041,7 @@
   }
  ],
  "look": {
-  "preset": "graphite",
+  "preset": "frost",
   "accent": "",
   "band": ""
  }
